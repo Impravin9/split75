@@ -1,0 +1,313 @@
+{
+  "video": "TITANIC: THE NIGHT THE OCEAN SWALLOWED A LEGEND",
+  "scenes": 26,
+  "new_images": 0,
+  "grade": "golden",
+  "min_plate_distance": 98,
+  "min_panel_distance": 43,
+  "distinct_settings": 2,
+  "most_common_setting_share": 0.92,
+  "layouts": {
+    "steps": 7,
+    "hero": 6,
+    "grid": 7,
+    "timeline": 6
+  },
+  "script_audit": {
+    "words": 1995,
+    "repeated_sentences": 0,
+    "repeat_5gram_ratio": 0.002,
+    "vocab_ratio": 0.383,
+    "opening_repeat_ratio": 0.0,
+    "warnings": []
+  },
+  "per_scene": [
+    {
+      "scene": 1,
+      "plate": "existing",
+      "plate_dist": 256,
+      "panel": "existing",
+      "panel_dist": 256,
+      "setting": "sea",
+      "tod": "night",
+      "era": "victorian",
+      "layout": "grid"
+    },
+    {
+      "scene": 2,
+      "plate": "existing",
+      "plate_dist": 126,
+      "panel": "existing",
+      "panel_dist": 127,
+      "setting": "sea",
+      "tod": "night",
+      "era": "medieval",
+      "layout": "hero"
+    },
+    {
+      "scene": 3,
+      "plate": "existing",
+      "plate_dist": 110,
+      "panel": "existing",
+      "panel_dist": 89,
+      "setting": "sea",
+      "tod": "day",
+      "era": "victorian",
+      "layout": "steps"
+    },
+    {
+      "scene": 4,
+      "plate": "existing",
+      "plate_dist": 112,
+      "panel": "existing",
+      "panel_dist": 101,
+      "setting": "sea",
+      "tod": "day",
+      "era": "ancient",
+      "layout": "timeline"
+    },
+    {
+      "scene": 5,
+      "plate": "existing",
+      "plate_dist": 109,
+      "panel": "existing",
+      "panel_dist": 78,
+      "setting": "sea",
+      "tod": "dusk",
+      "era": "victorian",
+      "layout": "hero"
+    },
+    {
+      "scene": 6,
+      "plate": "existing",
+      "plate_dist": 98,
+      "panel": "existing",
+      "panel_dist": 66,
+      "setting": "sea",
+      "tod": "dawn",
+      "era": "classic",
+      "layout": "steps"
+    },
+    {
+      "scene": 7,
+      "plate": "existing",
+      "plate_dist": 102,
+      "panel": "existing",
+      "panel_dist": 51,
+      "setting": "sea",
+      "tod": "day",
+      "era": "classic",
+      "layout": "grid"
+    },
+    {
+      "scene": 8,
+      "plate": "existing",
+      "plate_dist": 111,
+      "panel": "existing",
+      "panel_dist": 68,
+      "setting": "sea",
+      "tod": "day",
+      "era": "victorian",
+      "layout": "timeline"
+    },
+    {
+      "scene": 9,
+      "plate": "existing",
+      "plate_dist": 98,
+      "panel": "existing",
+      "panel_dist": 47,
+      "setting": "arctic",
+      "tod": "dawn",
+      "era": "classic",
+      "layout": "steps"
+    },
+    {
+      "scene": 10,
+      "plate": "existing",
+      "plate_dist": 104,
+      "panel": "existing",
+      "panel_dist": 61,
+      "setting": "sea",
+      "tod": "dawn",
+      "era": "ancient",
+      "layout": "timeline"
+    },
+    {
+      "scene": 11,
+      "plate": "existing",
+      "plate_dist": 103,
+      "panel": "existing",
+      "panel_dist": 54,
+      "setting": "arctic",
+      "tod": "night",
+      "era": "classic",
+      "layout": "grid"
+    },
+    {
+      "scene": 12,
+      "plate": "existing",
+      "plate_dist": 99,
+      "panel": "existing",
+      "panel_dist": 53,
+      "setting": "sea",
+      "tod": "dusk",
+      "era": "classic",
+      "layout": "hero"
+    },
+    {
+      "scene": 13,
+      "plate": "existing",
+      "plate_dist": 106,
+      "panel": "existing",
+      "panel_dist": 51,
+      "setting": "sea",
+      "tod": "night",
+      "era": "classic",
+      "layout": "grid"
+    },
+    {
+      "scene": 14,
+      "plate": "existing",
+      "plate_dist": 105,
+      "panel": "existing",
+      "panel_dist": 61,
+      "setting": "sea",
+      "tod": "night",
+      "era": "classic",
+      "layout": "timeline"
+    },
+    {
+      "scene": 15,
+      "plate": "existing",
+      "plate_dist": 106,
+      "panel": "existing",
+      "panel_dist": 80,
+      "setting": "sea",
+      "tod": "dusk",
+      "era": "classic",
+      "layout": "hero"
+    },
+    {
+      "scene": 16,
+      "plate": "existing",
+      "plate_dist": 116,
+      "panel": "existing",
+      "panel_dist": 62,
+      "setting": "sea",
+      "tod": "day",
+      "era": "classic",
+      "layout": "steps"
+    },
+    {
+      "scene": 17,
+      "plate": "existing",
+      "plate_dist": 104,
+      "panel": "existing",
+      "panel_dist": 80,
+      "setting": "sea",
+      "tod": "night",
+      "era": "classic",
+      "layout": "timeline"
+    },
+    {
+      "scene": 18,
+      "plate": "existing",
+      "plate_dist": 104,
+      "panel": "existing",
+      "panel_dist": 62,
+      "setting": "sea",
+      "tod": "night",
+      "era": "classic",
+      "layout": "hero"
+    },
+    {
+      "scene": 19,
+      "plate": "existing",
+      "plate_dist": 113,
+      "panel": "existing",
+      "panel_dist": 58,
+      "setting": "sea",
+      "tod": "night",
+      "era": "classic",
+      "layout": "grid"
+    },
+    {
+      "scene": 20,
+      "plate": "existing",
+      "plate_dist": 101,
+      "panel": "existing",
+      "panel_dist": 50,
+      "setting": "sea",
+      "tod": "dawn",
+      "era": "medieval",
+      "layout": "steps"
+    },
+    {
+      "scene": 21,
+      "plate": "existing",
+      "plate_dist": 105,
+      "panel": "existing",
+      "panel_dist": 43,
+      "setting": "sea",
+      "tod": "night",
+      "era": "medieval",
+      "layout": "grid"
+    },
+    {
+      "scene": 22,
+      "plate": "existing",
+      "plate_dist": 105,
+      "panel": "existing",
+      "panel_dist": 66,
+      "setting": "sea",
+      "tod": "day",
+      "era": "classic",
+      "layout": "steps"
+    },
+    {
+      "scene": 23,
+      "plate": "existing",
+      "plate_dist": 99,
+      "panel": "existing",
+      "panel_dist": 69,
+      "setting": "sea",
+      "tod": "day",
+      "era": "classic",
+      "layout": "timeline"
+    },
+    {
+      "scene": 24,
+      "plate": "existing",
+      "plate_dist": 102,
+      "panel": "existing",
+      "panel_dist": 45,
+      "setting": "sea",
+      "tod": "dawn",
+      "era": "victorian",
+      "layout": "hero"
+    },
+    {
+      "scene": 25,
+      "plate": "existing",
+      "plate_dist": 108,
+      "panel": "existing",
+      "panel_dist": 55,
+      "setting": "sea",
+      "tod": "night",
+      "era": "victorian",
+      "layout": "steps"
+    },
+    {
+      "scene": 26,
+      "plate": "existing",
+      "plate_dist": 108,
+      "panel": "existing",
+      "panel_dist": 63,
+      "setting": "sea",
+      "tod": "dusk",
+      "era": "victorian",
+      "layout": "grid"
+    }
+  ],
+  "guidance": "Visuals are unique per scene and per video. Monetization also depends on original narration, commentary and perspective that you add; review your script and YouTube's current inauthentic-content policy before publishing."
+}
