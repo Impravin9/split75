@@ -103,7 +103,7 @@ def main() -> int:
         "--cinematic-res", args.resolution,
     ]
     if args.device == "GPU":
-        command.extend(["--split75-device", "GPU"])
+        command.extend(["--neural-device", "GPU"])
     if args.max_scenes:
         command.extend(["--max-scenes", str(args.max_scenes)])
 
